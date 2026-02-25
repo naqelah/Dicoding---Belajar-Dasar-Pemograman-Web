@@ -1,0 +1,37 @@
+* {
+    font-family: sans-serif;
+}
+
+
+nav {
+    background-color: blue;
+    padding: 10px;
+}
+
+nav a {
+    color: white;
+    margin-right: 10px;
+    text-decoration: none;
+}
+.name{
+    display: inline;
+}
+
+.date {
+    display: inline;
+    font-size: 1em;
+    color: #888;
+}
+
+.container {
+    display:flex;
+}
+
+.image {
+    width: 300px;
+    margin-left: 20px;
+}
+
+.footer {
+    color: gray;
+}
